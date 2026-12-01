@@ -1,11 +1,11 @@
-# scoop-bash
+# scoop-script
 
-[![Tests](https://github.com/scillidan/scoop-bash/actions/workflows/ci.yml/badge.svg)](https://github.com/scillidan/scoop-bash/actions/workflows/ci.yml) [![Excavator](https://github.com/scillidan/scoop-bash/actions/workflows/excavator.yml/badge.svg)](https://github.com/scillidan/scoop-bash/actions/workflows/excavator.yml)
+[![Tests](https://github.com/scillidan/scoop-script/actions/workflows/ci.yml/badge.svg)](https://github.com/scillidan/scoop-script/actions/workflows/ci.yml) [![Excavator](https://github.com/scillidan/scoop-script/actions/workflows/excavator.yml/badge.svg)](https://github.com/scillidan/scoop-script/actions/workflows/excavator.yml)
 
-A Scoop bucket for non-standard packages — mainly bash-related (Git Bash) CLI tools and utilities.
+A Scoop bucket for non-standard packages — mainly bash-related (Git Bash) CLI tools and scripts.
 
 ## Usage
 
 ```pwsh
-scoop bucket add bash https://github.com/scillidan/scoop-bash
+scoop bucket add script https://github.com/scillidan/scoop-script
 ```
